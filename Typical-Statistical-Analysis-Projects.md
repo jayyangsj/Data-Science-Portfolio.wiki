@@ -1,5 +1,20 @@
 ## Project #2: House Price Prediction
 
+Data(from Kaggle.com): 4600 observations and 15 features.
+What is done:
+Data Pre-processed: 
+replaced missing values and erroneous values by the average of the column, plotted response variable(price) against all predictor variables, residual plots, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
+Fitting the model: 
+built a multiple linear regression model, optimizing it using backward elimination, forward selection, forward/backward selection, analyzed the summary of fit, and checked ANOVA.
+Evaluated model using AIC, BIC, R^2 and adjust R^2.
+
+In Progress: 
+Implementing Random Forest Regression and ANN for Regression & optimizing model.
+
+packages used in R: caTools, car, ggplot2<br/>
+<br/>
+<br/>
+## 
 Sample pairwise plots: response against each of the predictors from a total of 14 plots.
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png)
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png)
