@@ -1,5 +1,3 @@
-# **Welcome to my Data-Science-Portfolio!**
-
 ## Project #2: House Price Prediction
 
 Sample pairwise plots: response against each of the predictors from a total of 14 plots.
