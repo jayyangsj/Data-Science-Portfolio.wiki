@@ -1,4 +1,4 @@
-## Project #2: House Price Prediction
+## Project #2: House Price Prediction (in progress)
 
 Data(from Kaggle.com): 4600 observations and 15 features.
 What is done:
