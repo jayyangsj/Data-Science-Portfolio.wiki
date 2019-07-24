@@ -15,8 +15,23 @@ packages used in R: caTools, car, ggplot2<br/>
 <br/>
 <br/>
 ## 
-Sample pairwise plots: response against each of the predictors from a total of 14 plots.
-![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png)
-![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png)
-![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot4.png)
-![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot5.png)
+Sample pairwise plots: response against each of the predictors from a total of 14 plots.<br/>
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot4.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot5.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot6.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot7.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot8.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot9.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot10.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot11.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot12.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot13.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot14.png" width="200">
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot15.png" width="200">
+<br/>
+#
+<br/>
+![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code%201(House%20Price%20Prediction).png)
+#
