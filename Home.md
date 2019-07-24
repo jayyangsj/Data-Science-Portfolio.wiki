@@ -1,6 +1,8 @@
-Welcome to the Data-Science-Portfolio wiki!
+# **Welcome to my Data-Science-Portfolio!**
 
-Sample pairwise plots: response against each of the predictors
+## Project #2: House Price Prediction
+
+Sample pairwise plots: response against each of the predictors from a total of 14 plots.
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png)
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png)
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot4.png)
