@@ -10,14 +10,14 @@ Result: The result is amazingly accurate. The final accuracy is 0.9912 and with 
 
 #
 
-Predicted results vs test set values
+Predicted results vs test set values<br/>
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/y_test%20vs%20y_pred_1.png" width="140">
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/y_test%20vs%20y_pred_2.png" width="140">
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/y_test%20vs%20y_pred_3.png" width="140">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/y_test%20vs%20y_pred_4.png" width="140"><br/>
+<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/y_test%20vs%20y_pred_4.png" width="140">
 <br/>
 #
 <br/>
-
+Code:
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code.png)
 
