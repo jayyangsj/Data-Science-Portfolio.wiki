@@ -32,6 +32,5 @@ Sample pairwise plots: response against each of the predictors from a total of 1
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot15.png" width="200">
 <br/>
 #
-<br/>
+
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code%201(House%20Price%20Prediction).png)
-#
