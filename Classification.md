@@ -18,6 +18,6 @@ Predicted results vs test set values<br/>
 <br/>
 #
 <br/>
-Code:
+
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code.png)
 
