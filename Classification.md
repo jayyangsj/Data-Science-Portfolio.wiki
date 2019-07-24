@@ -1,5 +1,3 @@
-# **Welcome to my Data-Science-Portfolio!**
-
 ## Project 1: Breast Cancer Classification using Artificial Neural Network!
 
 The Artificial Neural Networks model was designed to have 30 variables in the input layer, 16 neutrons in each of the two columns in the hidden layer, and one binary output layer to predict breast cancer condition. The stochastic gradient descent mini batch size was 10 and the number of epochs was 100.
