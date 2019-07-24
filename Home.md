@@ -1,3 +1,3 @@
 # Welcome to my data science portfolio wiki home page.<br/>
 
-## Here you will find out about what I am doing on projects, what I am interest in and learning currently and a little bit about me.
+## Here you will find out about my projects, what I am learning, my interest and a little bit about me.<br/>
