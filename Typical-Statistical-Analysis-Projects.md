@@ -1,9 +1,10 @@
 ## Project #2: House Price Prediction (in progress)
 
-Data(from Kaggle.com): 4600 observations and 15 features.
-What is done:
-Data Pre-processed: 
+Data(from Kaggle.com): 4600 observations and 15 features.<br/>
+What is done:<br/>
+Data Pre-processed:
 replaced missing values and erroneous values by the average of the column, plotted response variable(price) against all predictor variables, residual plots, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
+<br/>
 Fitting the model: 
 built a multiple linear regression model, optimizing it using backward elimination, forward selection, forward/backward selection, analyzed the summary of fit, and checked ANOVA.
 Evaluated model using AIC, BIC, R^2 and adjust R^2.
