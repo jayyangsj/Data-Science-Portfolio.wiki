@@ -8,4 +8,3 @@ I also just started doing projects and consistent studying for about a week prio
 Please be patient and excuse my incomplete and over simplified presentations.
 <br/>
 ##
-It has been very heartbreaking for me that I could not dedicate myself to becoming an expert in data science before July, 2019. It has been so for many years. But, fortunately, I am recovering. I feel strongly urged to brief on this in case you are wondering what I was doing before July this year. I can hardly contain my excitement because I can finally restart the pursuit of my career and happiness.
