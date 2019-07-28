@@ -1,16 +1,18 @@
 ## Project #2: House Price Prediction (in progress)
 
 Data(https://www.kaggle.com/shilpitha/house-price-prediction): 4600 observations and 15 features.<br/>
-What is done:<br/>
-Data Pre-processed:
-replaced missing values and erroneous values by the average of the column, plotted response variable(price) against all predictor variables, residual plots, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
 <br/>
-Fitting the model: 
-built a multiple linear regression model, optimizing it using backward elimination, forward selection, forward/backward selection, analyzed the summary of fit, and checked ANOVA.
-Evaluated model using AIC, BIC, R^2 and adjust R^2.
+Challenge of this data: lots of missing values and outliers in the response variable, and outliers in predictor variables. 
+Can not simply replace missing values by the mean of the price column. Date of measurement, the year the house is built and renovated are not as intuitive to deal with.<br/>
 
-In Progress: 
-Implementing Random Forest Regression and ANN for Regression & optimizing model.
+1. What is done:<br/>
+* replaced missing values and erroneous values by the average according to the corresponding location of that observation.
+* plotted response variable(price) against each of the predictor variables, residual plots against fitted value, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
+* backward elimination to optimize model; consistently checked summary of fit, anova, R^2, AIC/BIC scores, and VIF each step.
+
+2. In Progress: 
+* Implementing Random Forest Regression & tuning parameters.
+* Learning about artificial neural network(ANN) for Regression.
 
 packages used in R: caTools, car, ggplot2<br/>
 <br/>
