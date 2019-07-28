@@ -1,6 +1,6 @@
 ## Project #2: House Price Prediction (in progress)
 
-Data(from Kaggle.com): 4600 observations and 15 features.<br/>
+Data(https://www.kaggle.com/shilpitha/house-price-prediction): 4600 observations and 15 features.<br/>
 What is done:<br/>
 Data Pre-processed:
 replaced missing values and erroneous values by the average of the column, plotted response variable(price) against all predictor variables, residual plots, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
