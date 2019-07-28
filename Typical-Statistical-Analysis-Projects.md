@@ -10,15 +10,15 @@ Can not simply replace missing values by the mean of the price column. Date of m
 * plotted response variable(price) against each of the predictor variables, residual plots against fitted value, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
 * backward elimination to optimize model; consistently checked summary of fit, anova, R^2, AIC/BIC scores, and VIF each step.
 
-2. In Progress: 
+2. In Progress:<br/>
 * Implementing Random Forest Regression & tuning parameters.
 * Learning about artificial neural network(ANN) for Regression.
 
-packages used in R: caTools, car, ggplot2<br/>
+packages used in R: caTools, car, ggplot2, randomForest, etc<br/>
 <br/>
 <br/>
-## 
-Sample pairwise plots: response against each of the predictors from a total of 14 plots.<br/>
+***
+Sample pairwise plots: response against each of the predictors from a total of 14 plots(coming soon).<br/>
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png" width="200">
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png" width="200">
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot4.png" width="200">
