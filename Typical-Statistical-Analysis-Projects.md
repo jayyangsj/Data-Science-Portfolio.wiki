@@ -14,7 +14,7 @@ For example, house A is missing the number of bedrooms and bathroom, but it has 
 
 2. In Progress:<br/>
 * Implementing Random Forest Regression & tuning parameters.
-* Learning about artificial neural network(ANN) for Regression.
+* Implementing about artificial neural network(ANN) for Regression.
 
 packages used in R: caTools, car, ggplot2, randomForest, etc<br/>
 <br/>
