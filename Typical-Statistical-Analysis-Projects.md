@@ -7,7 +7,7 @@ Can not simply replace missing values by the mean of the price column. Date of m
 
 1. What is done:<br/>
 * replaced missing values and erroneous values by the average according to the corresponding location of that observation.
-* plotted response variable(price) against each of the predictor variables, residual plots against fitted value, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
+* plotted response variable(price) against each of the predictor variables, residual plots against fitted value, QQ plots, detected and removed outliers, checked multidisciplinary and removed least significant predictor variables.
 * backward elimination to optimize model; consistently checked summary of fit, anova, R^2, AIC/BIC scores, and VIF each step.
 
 2. In Progress:<br/>
