@@ -5,7 +5,7 @@ Data(https://www.kaggle.com/shree1992/housedata):<br/>
 Challenge of this data:<br/>
 lots of missing values and outliers in the response variable and predictor variables. 
 Date of measurement, the year the house is built and renovated are not as intuitive to deal with. The missing values and outliers in this data set are cumbersome to deal with. They cannot be simply removed or replaced by column mean. Many criteria must be considered, for example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), we should fix the erroneous entries by filling them with the average of houses that share the same/very similar features and must be within the same neighborhood/location.<br/>
-For example, house A is missing the number of bedrooms and bathroom, but it has reasonable price, lot size and condition in central Seattle. The missing(or erroneous) entries should be filled(or replaced) by the average(or similar) number of bedrooms and bathrooms of houses in the same area and of similar features.
+For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The missing(or erroneous) entries should be filled(or replaced) by the average(or similar) number of bedrooms and bathrooms of houses in the same area and of similar features.
 
 1. What is done:<br/>
 * replaced missing/erroneous values in price(the response) by the average of the houses in the same location.
