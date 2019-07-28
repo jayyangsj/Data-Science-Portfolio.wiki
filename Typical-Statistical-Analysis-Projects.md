@@ -1,6 +1,6 @@
 ## Project #2: House Price Prediction (in progress)
 
-Data(https://www.kaggle.com/shilpitha/house-price-prediction): 4600 observations and 15 features.<br/>
+Data(https://www.kaggle.com/shree1992/housedata): 4600 observations and 15 features.<br/>
 <br/>
 Challenge of this data: lots of missing values and outliers in the response variable, and outliers in predictor variables. 
 Can not simply replace missing values by the mean of the price column. Date of measurement, the year the house is built and renovated are not as intuitive to deal with.<br/>
