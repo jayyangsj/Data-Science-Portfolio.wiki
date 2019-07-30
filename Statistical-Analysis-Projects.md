@@ -51,10 +51,19 @@ Data visualization to detect outliers, examine patterns, finding correlation bet
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="250" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="250" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="250" height="200"><br/>
-From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate.
-4. study and fix observations that have missing or erroneous values
-There are a few extreme cases and these observations are checked. They are not erroneous entries, so they are removed.
-There are houses that do not have a price(free house? don't think so!). The value is replaced accordingly as explained above. Two observations are missing entries for bedroom & bathroom. They are fixed by using the average of the houses that are in the same area and share the same price range.
+From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
+4. study and fix observations that have missing or erroneous values<br/>
+The extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
+
+There are houses that do not have a price(free house? don't think so!). We must fix that.<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price.png)<br/>
+The value is replaced by the average of each state the house is in.<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(code).png)<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(fixed).png)<br/>
+Two observations are missing entries for bedroom & bathroom. They are fixed by using the average of the houses that are in the same area and share the same price range.<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)
+<br/>
+
 
 5. re-plotting(repeat 3)
 
