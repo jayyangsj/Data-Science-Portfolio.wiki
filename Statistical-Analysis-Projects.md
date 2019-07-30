@@ -34,13 +34,12 @@ Two feature names are changed slightly for ease of plotting and reading.<br/>
 Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories.<br/>
 <br/>
 Data visualization to detect outliers, examine patterns, finding correlation between predictors.<br/>
-1. plot response against each predictor
+1. move response column to either the first or the last column of the data frame
+2. convert price to (price/1000)K for better plots and seeing less numbers(optional)
+3. plot every predictor against price and each of the remaining predictors
+4. study and fix observations that have missing or erroneous values
+5. re-plotting(repeat 3)
 
-2. plot predictor against each of the remaining predictors
-3. study and fix observations that have missing or erroneous values
-4. re-plotting(repeat 1 and 2)
-5. move response column to either the first or the last column of the data frame
-6. convert price to (price/1000)K for better plots and seeing less numbers(optional)
 <br/>
 Model building: Multi linear regression
 Model optimization and validation
