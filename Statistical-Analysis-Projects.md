@@ -36,8 +36,17 @@ Three features are related to time. Date is encoded as categorical since there a
 Data visualization to detect outliers, examine patterns, finding correlation between predictors.<br/>
 1. move response column to either the first or the last column of the data frame
 2. convert price to (price/1000)K for better plots and seeing less numbers(optional)
-3. plot every predictor against price and each of the remaining predictors
-<ima src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="200" height="400" />
+3. plot every predictor against price and each of the remaining predictors<br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="280">
 4. study and fix observations that have missing or erroneous values
 5. re-plotting(repeat 3)
 
