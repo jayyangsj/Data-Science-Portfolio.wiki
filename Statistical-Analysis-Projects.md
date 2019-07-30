@@ -37,20 +37,20 @@ Data visualization to detect outliers, examine patterns, finding correlation bet
 1. move response column to either the first or the last column of the data frame
 2. convert price to (price/1000)K for better plots and seeing less numbers(optional)
 3. plot every predictor against price and each of the remaining predictors<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot4.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot5.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot6.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot7.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot8.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot9.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot10.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot11.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="300" height="250">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="300" height="250"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot4.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot5.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot6.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot7.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot8.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot9.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot10.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot11.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="250" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="250" height="200"><br/>
 From price vs sqft_living and price vs , we can see a linear relationship. 
 4. study and fix observations that have missing or erroneous values
 There are a few extreme cases and these observations are checked. They are not erroneous entries, so they are removed.
