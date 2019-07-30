@@ -1,4 +1,3 @@
-flex: 1<Body>
 ## Project #2: House Price Prediction (in progress)
 
 Data(https://www.kaggle.com/shree1992/housedata):<br/>
@@ -22,28 +21,42 @@ packages used in R: caTools, car, ggplot2, randomForest, etc<br/>
 <br/>
 <br/>
 ***
-Sample pairwise plots: response against each of the predictors from a total of 14 plots(coming soon).<br/>
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot2.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot3.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot4.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot5.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot6.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot7.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot8.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot9.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot10.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot11.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot12.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot13.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot14.png" width="200">
-<img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot15.png" width="200">
-<br/>
-***
 <p align="center">
-### Presentation
+Presentation
 </p>
+<br/>
+Introduction:
+Data preprocessing:
+The data has the following features:
+bedrooms,bathrooms,sqft_living,sqft_lot,floors,waterfront,view,condition,sqft_above,sqft_basement,yr_built,yr_renovated,street,city,statezip,country.<br/>
+Features country, city, and street are removed. All houses are in Washington state and statezip is more specific than city, and street is unique for each observation.<br/>
+Two feature names are changed slightly for ease of plotting and reading.<br/>
+Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories.<br/>
+<br/>
+Data visualization to detect outliers, examine patterns, finding correlation between predictors.<br/>
+1. plot response against each predictor
+
+2. plot predictor against each of the remaining predictors
+3. study and fix observations that have missing or erroneous values
+4. re-plotting(repeat 1 and 2)
+5. move response column to either the first or the last column of the data frame
+6. convert price to (price/1000)K for better plots and seeing less numbers(optional)
+<br/>
+Model building: Multi linear regression
+Model optimization and validation
 ***
+<br/>
+
+Alternative method: random forest regression
+
 Code:(update coming soon)
 <br/>
 
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code%201(House%20Price%20Prediction).png)
+
+***
+
+***
+
+***
+````
