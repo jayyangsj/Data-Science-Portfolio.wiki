@@ -1,3 +1,4 @@
+flex: 1<Body>
 ## Project #2: House Price Prediction (in progress)
 
 Data(https://www.kaggle.com/shree1992/housedata):<br/>
@@ -37,7 +38,12 @@ Sample pairwise plots: response against each of the predictors from a total of 1
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot14.png" width="200">
 <img src="https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Rplot15.png" width="200">
 <br/>
-Partial Code:(update coming soon)
+***
+<p align="center">
+### Presentation
+</p>
+***
+Code:(update coming soon)
 <br/>
 
 ![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code%201(House%20Price%20Prediction).png)
