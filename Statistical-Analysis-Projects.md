@@ -31,7 +31,7 @@ The data has the following features:
 bedrooms,bathrooms,sqft_living,sqft_lot,floors,waterfront,view,condition,sqft_above,sqft_basement,yr_built,yr_renovated,street,city,statezip,country.<br/>
 Features country, city, and street are removed. All houses are in Washington state and statezip is more specific than city, and street is unique for each observation.<br/>
 Two feature names are changed slightly for ease of plotting and reading.<br/>
-Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories.<br/>
+Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later on in this project. <br/>
 <br/>
 Data prepressing: visualization to detect outliers, examine patterns, finding correlation between predictors, etc.<br/>
 
