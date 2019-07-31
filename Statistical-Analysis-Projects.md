@@ -57,7 +57,7 @@ The extreme cases spotted in plots are checked. They are not erroneous entries, 
 
 There are houses that do not have a price(free house? don't think so!). We must fix that.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price.png)<br/>
-The value is replaced by the average of each state the house is in.<br/>
+The value is replaced by the average of each state the house is in.　The ideal way is to compare significant predictors and take the average of those observations that share similarities in their features. <br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(code).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(fixed).png)<br/>
 Two observations are missing entries for bedroom & bathroom. They are fixed by using the average of the houses that are in the same area and share the same price range.<br/>
