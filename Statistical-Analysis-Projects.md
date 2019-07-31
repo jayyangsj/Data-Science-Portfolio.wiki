@@ -41,20 +41,20 @@ Data visualization to detect outliers, examine patterns, finding correlation bet
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)<br/>
 
 4. plot every predictor against price and each of the remaining predictors<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot4.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot5.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot6.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot7.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot8.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot9.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot10.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot11.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="250" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="250" height="200"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot4.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot5.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot6.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot7.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot8.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot9.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot10.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot11.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="220" height="200">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="220" height="200"><br/>
 From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
 
 5. study and fix observations that have missing or erroneous values<br/>
@@ -65,6 +65,13 @@ There are houses that do not have a price(free house? don't think so!). We must 
 The value is replaced by the average of each state the house is in.　The ideal way is to compare significant predictors and take the average of those observations that share similarities in their features. <br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(code).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(fixed).png)<br/>
+
+Spotted another error. Checked price average and trend for the city and zip code to confirm error. Unfortunately, there's no data for the price of houses in 1992 on Zillow. Since we assume the data set mostly correct while it was collected and recorded. All houses with extremely low prices are also checked. <br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Another%20error%20price%20(7800).png)<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Price%20check%20on%20Zillow%20(Algona%20WA%2098001).png)<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Zillow%20house%20price%20trend%20(Algona%20WA%2098001).png)<br/>
+
+<br/>
 Two observations are missing entries for bedroom & bathroom. They are fixed by using the average of the houses that are in the same area and share the same price range.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)<br/>
 <br/>
