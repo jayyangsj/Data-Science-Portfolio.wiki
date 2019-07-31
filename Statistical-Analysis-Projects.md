@@ -1,4 +1,4 @@
-## Project #2: House Price Prediction (in progress)
+## Project #2: House Price Prediction (in progress, incomplete, rough draft)
 
 Data(https://www.kaggle.com/shree1992/housedata):<br/>
 <br/>
