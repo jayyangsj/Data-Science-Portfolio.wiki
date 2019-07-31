@@ -34,9 +34,13 @@ Two feature names are changed slightly for ease of plotting and reading.<br/>
 Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories.<br/>
 <br/>
 Data visualization to detect outliers, examine patterns, finding correlation between predictors.<br/>
-1. move response column to either the first or the last column of the data frame
-2. convert price to (price/1000)K for better plots and seeing less numbers(optional)
-3. plot every predictor against price and each of the remaining predictors<br/>
+1. move response column to either the first or the last column of the data frame<br/>
+2. convert price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
+3. check missing values.<br/>
+
+![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)<br/>
+
+4. plot every predictor against price and each of the remaining predictors<br/>
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="250" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="250" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="250" height="200">
@@ -52,7 +56,8 @@ Data visualization to detect outliers, examine patterns, finding correlation bet
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="250" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="250" height="200"><br/>
 From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
-4. study and fix observations that have missing or erroneous values<br/>
+
+5. study and fix observations that have missing or erroneous values<br/>
 The extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
 
 There are houses that do not have a price(free house? don't think so!). We must fix that.<br/>
@@ -61,11 +66,11 @@ The value is replaced by the average of each state the house is in.　The ideal 
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(code).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(fixed).png)<br/>
 Two observations are missing entries for bedroom & bathroom. They are fixed by using the average of the houses that are in the same area and share the same price range.<br/>
-![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)
+![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)<br/>
 <br/>
 
 
-5. re-plotting(repeat 3)
+6. re-plotting(repeat 3)
 
 <br/>
 Model building: Multi linear regression
