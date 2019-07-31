@@ -92,13 +92,11 @@ Alternative method: random forest regression<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/random%20forest%20plot.png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/random%20forest(code).png)<br/>
 Random forest has the least error when there are 94 decision trees.<br/>
-sqrt(forest$mse[which.min(forest$mse)])
-[1] 225.7807
-> forest_pred = predict(forest, newdata = test_set2)
-> sum((forest_pred - test_set2$price)^2) / nrow(test_set2)
-[1] 28749.93
-> sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))
-[1] 169.558
+> sqrt(forest$mse[which.min(forest$mse)])<br/>
+[1] 225.7807<br/>
+> forest_pred = predict(forest, newdata = test_set2)<br/>
+> sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))<br/>
+[1] 169.558<br/>
 <br/>
 Code:(update coming soon)
 <br/>
