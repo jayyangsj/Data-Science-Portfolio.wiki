@@ -84,7 +84,9 @@ Two observations are missing entries for bedroom & bathroom. They are fixed by u
 
 <br/>
 Model building: Multi linear regression
-Model optimization and validation
+Model optimization and validation<br/>
+> sqrt(sum((y_pred - test_set$price))^2 / nrow(test_set))
+[1] 438.772
 ***
 <br/>
 
@@ -98,6 +100,9 @@ Random forest has the least error when there are 94 decision trees.<br/>
 > sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))<br/>
 [1] 169.558<br/>
 <br/>
+Conclusion:<br/>
+The difference in RMSE is large. 169.558(rf) vs 438.772(mlr). Random forest is much easier to implement in R and produces much more accurate predictions. 
+
 Code:(update coming soon)
 <br/>
 
