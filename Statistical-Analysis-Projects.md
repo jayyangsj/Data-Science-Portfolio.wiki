@@ -26,16 +26,18 @@ Presentation
 </p>
 <br/>
 Introduction:
-Data preprocessing:
 The data has the following features:
 bedrooms,bathrooms,sqft_living,sqft_lot,floors,waterfront,view,condition,sqft_above,sqft_basement,yr_built,yr_renovated,street,city,statezip,country.<br/>
 Features country, city, and street are removed. All houses are in Washington state and statezip is more specific than city, and street is unique for each observation.<br/>
 Two feature names are changed slightly for ease of plotting and reading.<br/>
 Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories.<br/>
 <br/>
-Data visualization to detect outliers, examine patterns, finding correlation between predictors.<br/>
+Data prepressing: visualization to detect outliers, examine patterns, finding correlation between predictors, etc.<br/>
+
 1. move response column to either the first or the last column of the data frame<br/>
+
 2. convert price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
+
 3. check missing values.<br/>
 
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)<br/>
@@ -56,7 +58,7 @@ Data visualization to detect outliers, examine patterns, finding correlation bet
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="220" height="200">
 <img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="220" height="200"><br/>
 From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
-
+<br/>
 5. study and fix observations that have missing or erroneous values<br/>
 The extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
 
@@ -85,8 +87,18 @@ Model optimization and validation
 ***
 <br/>
 
-Alternative method: random forest regression
-
+Alternative method: random forest regression<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/random%20forest%20plot.png)<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/random%20forest(code).png)<br/>
+Random forest has the least error when there are 94 decision trees.<br/>
+sqrt(forest$mse[which.min(forest$mse)])
+[1] 225.7807
+> forest_pred = predict(forest, newdata = test_set2)
+> sum((forest_pred - test_set2$price)^2) / nrow(test_set2)
+[1] 28749.93
+> sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))
+[1] 169.558
+<br/>
 Code:(update coming soon)
 <br/>
 
