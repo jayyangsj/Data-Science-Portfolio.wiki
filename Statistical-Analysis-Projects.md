@@ -1,6 +1,7 @@
-## Project #2: House Price Prediction (in progress, incomplete, rough draft)
+## Project #2: House Price Prediction 
+> (in progress, incomplete, rough draft)<br/>
 
-Data(https://www.kaggle.com/shree1992/housedata):<br/>
+Data source: https://www.kaggle.com/shree1992/housedata <br/>
 <br/>
 Challenge of this data:<br/>
 lots of missing values and outliers in the response variable and predictor variables. 
