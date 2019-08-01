@@ -4,21 +4,25 @@
 Data source: https://www.kaggle.com/shree1992/housedata <br/>
 <br/>
 Challenge of this data:<br/>
-lots of missing values and outliers in the response variable and predictor variables. 
-Date of measurement, the year the house is built and renovated are not as intuitive to deal with. The missing values and outliers in this data set are cumbersome to deal with. They cannot be simply removed or replaced by column mean. Many criteria must be considered, for example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), we should fix the erroneous entries by filling them with the average of houses that share the same/very similar features and must be within the same neighborhood/location.<br/>
+lots of missing values, erroneous values, outliers in the response variable and (influential)predictor variables. 
+Date of measurement, the year the house is built and renovated are not as intuitive to deal with. The erroneous values and outliers in this data set are cumbersome to deal with. They cannot be simply removed or replaced by column mean.<br/>
+Many areas in real estate prices must be considered. For example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), we should fix the erroneous entries by filling them by the average of houses that share the same/very similar features and must be within the same neighborhood/location.<br/>
 For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The number of bedrooms and bathrooms should be replaced by the average(or similar) number of bedrooms and bathrooms of the houses that are in the same area and share similar features. Because there's less variation in house price and features within smaller neighborhood, using 'zip code' as a predictor is preferred over 'city'.
 
 1. What is done:<br/>
-* replaced missing/erroneous values in price(the response) by the average of the houses in the same location.
+* replaced missing/erroneous values in price(the response) by the average of the houses in the same location and have similar features.
 * replaced missing/erroneous values in predictor variables by the average of the houses that share the same or similar values in the corresponding features.
 * plotted response variable(price) against each of the predictor variables, predictor vs predictor, residual plots against fitted value, QQ plots, detected and removed outliers.
-* backward elimination to optimize model; consistently checked summary of fit, anova, R^2, AIC/BIC scores, and VIF each step. Checked multidisciplinary each step, and removed least significant predictor variables.
+* backward elimination to optimize model; consistently checking summary of fit, anova, R^2, AIC/BIC scores, and VIF each step. Dealt with multidisciplinary by removing the least significant predictor variable among the heavily correlated predictors until vif score is acceptable(e.g. below 3 or 5).<br/?
+
+Implemented Random Forest Regression and found optimal number of trees. Working on learning about and implementing other techniques that are used in random forest regression.
 
 2. In Progress:<br/>
-* Implementing Random Forest Regression & tuning parameters.
-* Implementing about artificial neural network(ANN) for Regression.
+* Converting manual code to R functions or for loops that find outliers, influential values, plotting all pairwise plots, and missing values, etc.
+* Polishing work already done
+* Learning more about random forest regression.
 
-packages used in R: caTools, car, ggplot2, randomForest, etc<br/>
+packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 <br/>
 <br/>
 ***
