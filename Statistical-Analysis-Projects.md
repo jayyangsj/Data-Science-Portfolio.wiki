@@ -38,33 +38,24 @@ Two feature names are changed slightly for ease of plotting and reading.<br/>
 Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later on in this project. <br/>
 <br/>
 Data prepressing: visualization to detect outliers, examine patterns, finding correlation between predictors, etc.<br/>
+<br/>
 
-1. move response column to either the first or the last column of the data frame<br/>
+move response column to either the first or the last column of the data frame<br/>
 
-2. convert price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
+convert price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
 
-3. check missing values.<br/>
-
+check missing values.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)<br/>
 
-4. plot every predictor against price and each of the remaining predictors<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot1.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot2.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot3.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot4.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot5.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot6.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot7.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot8.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot9.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot10.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot11.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot12.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot13.png" width="220" height="200">
-<img src="https://github.com/jayyangsj/Storage/blob/master/Rplot14.png" width="220" height="200"><br/>
+plot every price against predictor:<br/>
+https://github.com/jayyangsj/Storage/blob/master/price%20vs%20predictor%20w%20outlier.pdf
+
+pairwise predictor plot:<br/>
+https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
+<br/>
 From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
 <br/>
-5. study and fix observations that have missing or erroneous values<br/>
+study and fix observations that have missing or erroneous values<br/>
 The extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
 
 There are houses that do not have a price(free house? don't think so!). We must fix that.<br/>
@@ -84,7 +75,7 @@ Two observations are missing entries for bedroom & bathroom. They are fixed by u
 <br/>
 
 
-6. re-plotting(repeat 3)
+re-plotting(repeat 3)
 
 <br/>
 Model building: Multi linear regression
