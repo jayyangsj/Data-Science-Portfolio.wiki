@@ -5,7 +5,7 @@ Data source: https://www.kaggle.com/shree1992/housedata <br/>
 <br/>
 Challenge of this data:<br/>
 lots of missing values, erroneous values, outliers in the response variable and (influential)predictor variables. 
-Date of measurement, the year the house is built and renovated are not as intuitive to deal with. The erroneous values and outliers in this data set are cumbersome to deal with. They cannot be simply removed or replaced by column mean.<br/>
+Date of measurement, the year the house is built and renovated are not as intuitive to deal with. The erroneous values and outliers in this data set are cumbersome to deal with. They cannot be simply replaced by column mean unless there are very few of those observations in proportion to the observations in the data set.<br/>
 Many areas in real estate prices must be considered. For example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), we should fix the erroneous entries by filling them by the average of houses that share the same/very similar features and must be within the same neighborhood/location.<br/>
 For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The number of bedrooms and bathrooms should be replaced by the average(or similar) number of bedrooms and bathrooms of the houses that are in the same area and share similar features. Because there's less variation in house price and features within smaller neighborhood, using 'zip code' as a predictor is preferred over 'city'.
 
