@@ -13,7 +13,7 @@ For example, house A is missing the number of bedrooms and bathrooms, but it has
 * replaced missing/erroneous values in price(the response) by the average of the houses in the same location and have similar features.
 * replaced missing/erroneous values in predictor variables by the average of the houses that share the same or similar values in the corresponding features.
 * plotted response variable(price) against each of the predictor variables, predictor vs predictor, residual plots against fitted value, QQ plots, detected and removed outliers.
-* backward elimination to optimize model; consistently checking summary of fit, anova, R^2, AIC/BIC scores, and VIF each step. Dealt with multidisciplinary by removing the least significant predictor variable among the heavily correlated predictors until vif score is acceptable(e.g. below 3 or 5).<br/?
+* backward elimination to optimize model; consistently checking summary of fit, anova, R^2, AIC/BIC scores, and VIF each step. Dealt with multidisciplinary by removing the least significant predictor variable among the heavily correlated predictors until vif score is acceptable(e.g. below 3 or 5).<br/>
 
 Implemented Random Forest Regression and found optimal number of trees. Working on learning about and implementing other techniques that are used in random forest regression.
 
