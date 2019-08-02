@@ -76,7 +76,9 @@ Non zero erroneous value in response. Checked price average and trend in the cor
 
 <br/>
 Two observations are missing entries for bedroom & bathroom. They are replaced by the average of bed & bath rooms of those houses in the same zip code and share the same price range.<br/>
+
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)<br/>
+
 <br/>
 
 re-plotting<br/>
@@ -97,7 +99,7 @@ RMSE.<br/>
 
 Alternative method: random forest regression<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/random%20forest%20plot.png)<br/>
-![](https://github.com/jayyangsj/Storage/blob/master/random%20forest(code).png)<br/>
+
 Random forest has the least error when there are 94 decision trees.<br/>
 > sqrt(forest$mse[which.min(forest$mse)])<br/>
 <br/>
