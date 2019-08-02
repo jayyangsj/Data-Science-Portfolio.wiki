@@ -56,11 +56,10 @@ A large scatter plot of all features with analytics can be helpful. It's stored 
 https://github.com/jayyangsj/Storage/blob/master/massive%20scatter%20plot.pdf<br/>
 Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above.<br/>
 
-
 replaced erroneous values.<br/>
 
 Studied data and fixed observations that have erroneous values<br/>
-The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of luxurious estate but average price of houses. <br/>
+The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of luxurious estate but average price of houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be outliers nonetheless.<br/>
 Screened out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).<br/>
 
 Fixed erroneous values(0 price) in response.<br/>
