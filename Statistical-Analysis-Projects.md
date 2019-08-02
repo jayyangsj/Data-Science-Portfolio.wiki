@@ -45,7 +45,7 @@ visualized data to find outliers, influential and leverage points, examine patte
 price against each predictor plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/price%20vs%20predictor%20w%20outlier.pdf
 <br/>
-From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations are obscuring the plot. If fitted with these observation, the model can be very inaccurate. There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
+From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations obscuring the plot. If fitted with these observation, the model can be very inaccurate. There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
 pairwise predictor only plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
 <br/>
@@ -60,7 +60,7 @@ Learned more knowledge about real estate and relevant data. For example, sqft_ab
 replaced erroneous values.<br/>
 
 Studied data and fixed observations that have erroneous values<br/>
-3 extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
+The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of luxurious estate but average price of houses. <br/>
 Screened out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).<br/>
 
 Fixed erroneous values(0 price) in response.<br/>
