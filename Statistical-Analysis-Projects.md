@@ -7,7 +7,7 @@ Data source: https://www.kaggle.com/shree1992/housedata <br/>
 There are a lot of erroneous values, outliers in the response and influential predictor variables. Quite a few times, some observations managed to stay hidden from detection.In order to pre-process data as ideal as possible, this step has been cumbersome.<br/>
 0 price houses could not be simply replaced by column mean, unless there are very few of those observations in proportion to the number of observations in the data set.<br/>
 Many areas in real estate prices were considered. For example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), the erroneous entries are filled by the average of houses that share the same or similar features and are within the same neighborhood/location(used state zip code).<br/>
-For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The number of bedrooms and bathrooms was replaced by the average number of bedrooms and bathrooms of the houses that are in the same area and within certain range of features(e.g. lot size).<br/>
+For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The number of bedrooms and bathrooms was replaced by the average number of bedrooms and bathrooms of the houses that are in the same area and within certain range of features(e.g. lot size). However, it may not be necessary to consider too many features. Price of houses have extreme variations depending on the location, so it might suffice to use average of prices according to house location. <br/>
 
 1. What is done:<br/>
 * replaced erroneous values in price(the response) by the average of the houses in the same location and have similar feature values.
@@ -34,7 +34,9 @@ packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 > #### Introduction:<br/>
 (coming soon)<br/>
 > #### Data prepressing:<br/>
-Country, city, and street Features were removed. All houses are in Washington state and statezip is more specific than city. Street is unique for each observation. Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later. <br/>
+Country, city, and street Features were removed. All houses are in Washington state. Street is unique for each observation. 
+We could use either city or state zip code as categorical feature for location.<br/>
+Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later. <br/>
 moved response column to the first column of the data frame.<br/>
 converted price to (price/1000)K for better plots and seeing less 0's.(optional)<br/>
 
@@ -45,8 +47,9 @@ visualized data to find outliers, influential and leverage points, examine patte
 price against each predictor plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/price%20vs%20predictor%20w%20outlier.pdf
 <br/>
-From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations obscuring the plot. If fitted with these observation, not only the model is very inaccurate, but most further visualization can be unreadable. <br/>
-There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
+We can see some linear relationship between response and a few predictors. For example, price vs sqft_living plot, and it makes sense intuitively. However, there are extreme observations that ruined the plots. The model would be extremely inaccurate and most further visualization can be unreadable. <br/>
+There are also possible influential points that would significantly decrease the accuracy of the model as well. Those will be kept for now and dealt with later on. <br/>
+
 pairwise predictor only plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
 <br/>
@@ -59,7 +62,8 @@ Learned more knowledge about real estate and relevant data. For example, sqft_ab
 ======================================================insert img
 
 Studied data and fixed observations that have erroneous values.<br/>
-The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of extreme luxurious estate but average price of houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be removed as outliers nonetheless.<br/>
+The 3 extreme cases spotted in plots are checked. 2 of which are erroneous entries and removed. One other entry is a luxurious house and removed since the interest is not determining the average of luxurious houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be removed as outliers nonetheless. Moreover, these points will obscure most plots later on.<br/>
+
 Screened out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).<br/>
 
 Fixed erroneous or missing values(0 price) in response. The data didn't have any NA entries so missing values were not detected in earlier step. So 0 price, 0 bedrooms and 0 bathrooms are treated as missing values and replaced. <br/>
