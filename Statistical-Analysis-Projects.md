@@ -106,14 +106,11 @@ Random forest has the least error when there are 94 decision trees.<br/>
 <br/>
 The difference in RMSE is large. . Random forest is much easier to implement in R and produces much more accurate predictions. 
 
-Code:(update coming soon)
+Feature Importance through random forest
+
+
+
 <br/>
-
-![](https://github.com/jayyangsj/Data-Science-Portfolio/blob/master/Code%201(House%20Price%20Prediction).png)
-
 ***
 
-***
-
-***
 ````
