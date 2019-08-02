@@ -99,12 +99,12 @@ Alternative method: random forest regression<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/random%20forest(code).png)<br/>
 Random forest has the least error when there are 94 decision trees.<br/>
 > sqrt(forest$mse[which.min(forest$mse)])<br/>
-[1] 225.7807<br/>
+<br/>
 > forest_pred = predict(forest, newdata = test_set2)<br/>
 > sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))<br/>
-[1] 169.558<br/>
 <br/>
-The difference in RMSE is large. 169.558(rf) vs 438.772(mlr). Random forest is much easier to implement in R and produces much more accurate predictions. 
+<br/>
+The difference in RMSE is large. . Random forest is much easier to implement in R and produces much more accurate predictions. 
 
 Code:(update coming soon)
 <br/>
