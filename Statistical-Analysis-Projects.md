@@ -37,26 +37,36 @@ Features country, city, and street are removed. All houses are in Washington sta
 Two feature names are changed slightly for ease of plotting and reading.<br/>
 Three features are related to time. Date is encoded as categorical since there aren't many different dates and it is not a cohort analysis; year_built(yr_built) and year_renovated(yr_renovated) are replaced by the number of years elapsed until this year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later on in this project. <br/>
 <br/>
-Data prepressing: visualization to detect outliers, examine patterns, finding correlation between predictors, etc.<br/>
-<br/>
 
-move response column to either the first or the last column of the data frame<br/>
+> #### Data prepressing:<br/>
+visualized data outliers, influential and leverage points, examine patterns, checking correlation between predictors, etc.<br/>
+moving response column to the first column of the dataframe<br/>
 
-convert price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
 
-check missing values.<br/>
+converting price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
+
+
+checking for missing values.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)<br/>
 
-plot every price against predictor:<br/>
+price against each predictor plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/price%20vs%20predictor%20w%20outlier.pdf
-
-pairwise predictor plot:<br/>
+<br/>
+From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations are obscuring the plot. If fitted with these observation, the model can be very inaccurate. There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
+pairwise predictor only plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
 <br/>
-From price vs sqft_living and price vs , we can see a linear relationship. But the extreme observations are obscuring the plots, if fitted with these observation, the model can be very inaccurate. <br/>
+correlation matrix<br/>
+![](https://github.com/jayyangsj/Storage/blob/master/Correlation%20Matrix.png)
 <br/>
-study and fix observations that have missing or erroneous values<br/>
+
+Visualized data before handling possible influential, leverage or outliers to have a general idea of the data. Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above.<br/>
+
+
+
+Studied data and fixed observations that have missing or erroneous values<br/>
 The extreme cases spotted in plots are checked. They are not erroneous entries, so they are removed.<br/>
+On to next, screen out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).
 
 There are houses that do not have a price(free house? don't think so!). We must fix that.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price.png)<br/>
