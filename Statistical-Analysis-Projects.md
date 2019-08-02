@@ -50,9 +50,10 @@ pairwise predictor only plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
 <br/>
 correlation matrix<br/>
-![](https://github.com/jayyangsj/Storage/blob/master/Correlation%20Matrix.png)
+![](https://github.com/jayyangsj/Storage/blob/master/Correlation%20Heatmap.png)
 <br/>
-
+A large scatter plot of all features with analytics can be helpful. It's stored as a pdf file for better view.<br/> 
+https://github.com/jayyangsj/Storage/blob/master/massive%20scatter%20plot.pdf<br/>
 Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above.<br/>
 
 
