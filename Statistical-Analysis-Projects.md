@@ -35,40 +35,40 @@ packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 (coming soon)<br/>
 > #### Data prepressing:<br/>
 Country, city, and street Features were removed. All houses are in Washington state and statezip is more specific than city. Street is unique for each observation. Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later. <br/>
-moved response column to the first column of the dataframe.<br/>
-converted price to (price/1000)K for better plots and seeing less numbers(optional)<br/>
+moved response column to the first column of the data frame.<br/>
+converted price to (price/1000)K for better plots and seeing less 0's.(optional)<br/>
 
 checked for missing values.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)
 <br/>
-visualized data to find outliers, influential and leverage points, examine patterns and check correlation among predictors, etc.<br/>
+visualized data to find outliers, influential and leverage points, examine patterns and check correlation among predictors, etc. I personally prefer seeing a lot of plots, from basic pairwise plots to large scatter plots with analytics.<br/>
 price against each predictor plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/price%20vs%20predictor%20w%20outlier.pdf
 <br/>
-From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations obscuring the plot. If fitted with these observation, the model can be very inaccurate. There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
+From price vs sqft_living plot, we can see a linear relationship. However, there are extreme observations obscuring the plot. If fitted with these observation, not only the model is very inaccurate, but most further visualization can be unreadable. <br/>
+There are also possible influential points that would significantly decrease the accuracy of the model as well. <br/>
 pairwise predictor only plots:<br/>
 https://github.com/jayyangsj/Storage/blob/master/predictor%20vs%20predictor%20w%20outlier.pdf
 <br/>
-correlation matrix<br/>
+correlation heatmap<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Correlation%20Heatmap.png)
 <br/>
-A large scatter plot of all features with analytics can be helpful. It's stored as a pdf file for better view.<br/> 
+A large scatter plot of all features with analytics is stored as a pdf file for better view.<br/> 
 https://github.com/jayyangsj/Storage/blob/master/massive%20scatter%20plot.pdf<br/>
-Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above.<br/>
+Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above. It is deemed to remove two of these predictors before we fit the model, but a model is fitted with all observations and all 15 predictors just to see how bad it is.<br/>
+======================================================insert img
 
-replaced erroneous values.<br/>
-
-Studied data and fixed observations that have erroneous values<br/>
-The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of luxurious estate but average price of houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be outliers nonetheless.<br/>
+Studied data and fixed observations that have erroneous values.<br/>
+The 3 extreme cases spotted in plots are checked. They are not erroneous entries, and they are removed since the interest is not determining the average of extreme luxurious estate but average price of houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be removed as outliers nonetheless.<br/>
 Screened out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).<br/>
 
-Fixed erroneous values(0 price) in response.<br/>
+Fixed erroneous or missing values(0 price) in response. The data didn't have any NA entries so missing values were not detected in earlier step. So 0 price, 0 bedrooms and 0 bathrooms are treated as missing values and replaced. <br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price.png)<br/>
 The values was replaced by the average price the houses that have the same zip code. (implementing: also consider similar values in other features).<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(code).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price(fixed).png)<br/>
 
-Non zero erroneous value in response. Checked price average and trend in the corresponding city, zip code and other features for confirmation. Unfortunately, there's no data for the price of houses in 1992 on Zillow. All houses with extremely low prices are also checked. <br/>
+Non zero erroneous value in response. Checked price average and trend in the corresponding city, zip code and other features for confirmation. Unfortunately, there's no data for the price of houses in 1992 on Zillow. An official record can be very helpful to validate the data. All houses with extremely low prices are also checked. <br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Another%20error%20price%20(7800).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Price%20check%20on%20Zillow%20(Algona%20WA%2098001).png)<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Zillow%20house%20price%20trend%20(Algona%20WA%2098001).png)<br/>
@@ -79,7 +79,7 @@ Two observations are missing entries for bedroom & bathroom. They are replaced b
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20bed.png)<br/>
 
 <br/>
-
+==========================================================================
 re-plotting<br/>
 <br/>
 
@@ -92,7 +92,7 @@ Model optimization.<br/>
 Prediction.<br/>
 RMSE.<br/>
 > sqrt(sum((y_pred - test_set$price))^2 / nrow(test_set))
-[1] 438.772
+
 ***
 <br/>
 
