@@ -2,9 +2,8 @@
 
 ## Here you will find out about my projects, what I am learning, my interest and a little bit about me.<br/>
 
-My projects(in progress) are partially presented on wiki pages. They are to the right of the screen. For example, Classification. 
-I just started uploading to github.com a few days ago, there are still a lot of things to construct and polish. 
-I also just started doing projects and consistent studying for about a week prior to uploading to github.
-Please be patient and excuse my incomplete and over simplified presentations.
-<br/>
+My projects(in progress) are partially presented on wiki pages. They are to the right of the screen. For example, Statistical Analysis Project within which you will see my 'house price prediction' project. <br/>
+I just started uploading to github(I wish I uploaded all my academic projects a while ago). There are still a lot of things to do, test, implement, polish and upload. Please be patient and excuse my incomplete and over simplified presentations.<br/>
+I work on my projects and learn about data science everyday, so they will be constantly changing and improving.<br/>
+I am currently learning about CNN in deep learning, topics in data mining, reading a textbook in time series analysis.<br/>
 ##
