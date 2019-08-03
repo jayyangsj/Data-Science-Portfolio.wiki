@@ -1,7 +1,6 @@
 (initiating)
-### Project 3: Cohort Analysis vs A/B testing
-
-Cohort Analysis vs A/B testing.(Will apply on patient data later)
+### Project 3: Cohort Analysis w/ toy data
+(Will apply on patient data later)
 
 Tracking treatment and control groups and extracting information and patterns to see how two different groups progress in their status as time elapses.
 
