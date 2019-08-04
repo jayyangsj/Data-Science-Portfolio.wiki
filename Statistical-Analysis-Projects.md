@@ -4,6 +4,7 @@
 Data source: https://www.kaggle.com/shree1992/housedata <br/>
 <br/>
 ##### Challenge of this data:<br/>
+The biggest challenge of this project is cleaning it. <br/>
 There are a lot of erroneous values, outliers in the response and influential predictor variables. Quite a few times, some observations managed to stay hidden from detection.In order to pre-process data as ideal as possible, this step has been cumbersome.<br/>
 0 price houses could not be simply replaced by column mean, unless there are very few of those observations in proportion to the number of observations in the data set.<br/>
 Many areas in real estate prices were considered. For example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), the erroneous entries are filled by the average of houses that share the same or similar features and are within the same neighborhood/location(used state zip code).<br/>
