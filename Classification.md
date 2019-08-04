@@ -1,6 +1,7 @@
-## Project #1: Breast Cancer Classification using Artificial Neural Network (paused)
+## Project #1: Breast Cancer Classification using Artificial Neural Network (in progress)
 
-Data(Kaggle.com): There are 30 predictor variables and 1 binary response variable. The binary outcome is benign or malignant.<br/>
+Data(Kaggle.com): There are 30 predictor variables and 1 binary response variable. The binary outcome is benign or malignant. The data is already cleaned. This is an exercise to learn about classification using ANN and other ML classification methods. <br/>
+
 What is done:<br/>
 The Artificial Neural Networks model was built with 30 variables in the input layer, 16 neutrons in each of the two columns in the hidden layer, and one binary output layer to predict breast cancer condition. The stochastic gradient descent mini batch size was 10 and the number of epochs was 100.
 
