@@ -62,10 +62,9 @@ https://github.com/jayyangsj/Storage/blob/master/massive%20scatter%20plot.pdf<br
 Learned more knowledge about real estate and relevant data. For example, sqft_above is defined as sqft_living(size of living space) minus sqft_basement(size of basement), therefore, sqft_living should have higher correlation to sqft_above. It is deemed to remove two of these predictors before we fit the model, but a model is fitted with all observations and all 15 predictors just to see how bad it is.<br/>
 ======================================================insert img
 
+Taking care of erroneous values: <br/>
 Studied data and fixed observations that have erroneous values.<br/>
-The 3 extreme cases spotted in plots are checked. 2 of which are erroneous entries and removed. One other entry is a luxurious house and removed since the interest is not determining the average of luxurious houses. It is, however, controversial to remove points without determining if they really have no value to the study or the model. Though, if fitted and transformed a model with these 3 observations, they would be removed as outliers nonetheless. Moreover, these points will obscure most plots later on.<br/>
-
-Screened out outliers(unusual obs. in response), influential points and leverage points(unusual obs. in predictors).<br/>
+The 3 extreme cases spotted in plots are checked. 2 of which are erroneous entries and removed. One other entry is a luxurious house and removed since the interest is not determining the average of luxurious houses. (It is, however, controversial to remove points without determining if they really have no value to the study or the model). Moreover, these points will obscure most plots later on.<br/>
 
 Fixed erroneous or missing values(0 price) in response. The data didn't have any NA entries so missing values were not detected in earlier step. So 0 price, 0 bedrooms and 0 bathrooms are treated as missing values and replaced. <br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Obs%20missing%20price.png)<br/>
@@ -91,9 +90,33 @@ re-plotting<br/>
 > #### Model building: <br/>
 
 Multi linear regression model is selected. <br/>
-Residual plots and other plots of the fit.
-Model transformation was done using Box-Cox formula to find approximately optimal lambda. Residual plots are no longer funnel shape after transformation.<br/>
+Residual plots and other plots of the fit.<br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="400" width="480">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="400" width="480">
+From the plot of residual vs fitted values, we can see a funnel shape which means this model requires transformation. 
+From the square root of standardized residual vs fitted plot, we can see violation of homoscedasticity assumption. If variances of residuals have the same distribution, the line should be relatively flat. <br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="400" width="480"><br/>
+No points are outside the red lines but there certainly many points that have much larger Cook's distance than the majority bulk. These 'standouts' will certainly influence the regression model.<br/>
+QQ Plot<br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="400" width="480"><br/>
+QQ plot indicates big problems, the model assumption of normality is not met.<br/>
+<br/>
+
+Model Transformation: <br/>
+
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="400" width="480">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="400" width="480"><br/>
+Model transformation was done using Box-Cox formula to find approximately optimal lambda at 0.1. Residual plots are no longer funnel shape after transformation. However, the red lines in both residual plots are still not flat enough due to influential and leverage points(outliers in predictors). <br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="400" width="480"><br/>
+<br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="400" width="480"><br/>
+The QQ plot looks better but the tails are still obscuring the normality assumption. If it is indeed normal, most points should lie very closely to the line.<br/>
+Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. <br/>
+
 Model optimization.<br/>
+The goal is to optimize the model to predict average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
+On the other hand, it would make sense to keep most of the predictors if the goal is to determine which predictor variable contribute the most. This is better addressed in Random Forest section because it has a very useful tool called 'feature importance' which effectively determines how much each variable matter to the response.<br/>
+
 Prediction.<br/>
 RMSE.<br/>
 > sqrt(sum((y_pred - test_set$price))^2 / nrow(test_set))
@@ -111,7 +134,7 @@ Random forest has the least error when there are 94 decision trees.<br/>
 > sqrt(sum((forest_pred - test_set2$price)^2) / nrow(test_set2))<br/>
 <br/>
 <br/>
-The difference in RMSE is large. . Random forest is much easier to implement in R and produces much more accurate predictions. 
+The difference in RMSE is large. Random forest is much easier to implement in R and produces much more accurate predictions. 
 
 Feature Importance through random forest
 
