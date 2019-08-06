@@ -20,7 +20,7 @@ For example, house A is missing the number of bedrooms and bathrooms, but it has
 2. In Progress:<br/>
 * Optimizing code and converting some code to functions.
 * Uploading more graphics and code; polishing work already done.
-* Learning more about the application and practicality about random forest by reading scholar papers and learning online.<br/>
+* Learning more about the application and practicality about random forest by reading scholarly papers and learning online.<br/>
 
 packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 <br/>
