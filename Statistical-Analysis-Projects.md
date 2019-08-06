@@ -84,32 +84,32 @@ Two observations are missing entries for bedroom & bathroom. They are replaced b
 
 <br/>
 ==========================================================================
-re-plotting<br/>
+
 <br/>
 
 > #### Model building: <br/>
 
 Multi linear regression model is selected. <br/>
 Residual plots and other plots of the fit.<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="400" width="480">
-<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="400" width="480">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="380" width="440">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="380" width="440">
 From the plot of residual vs fitted values, we can see a funnel shape which means this model requires transformation. 
 From the square root of standardized residual vs fitted plot, we can see violation of homoscedasticity assumption. If variances of residuals have the same distribution, the line should be relatively flat. <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="400" width="480"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="380" width="440"><br/>
 No points are outside the red lines but there certainly many points that have much larger Cook's distance than the majority bulk. These 'standouts' will certainly influence the regression model.<br/>
 QQ Plot<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="400" width="480"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="380" width="440"><br/>
 QQ plot indicates big problems, the model assumption of normality is not met.<br/>
 <br/>
 
 Model Transformation: <br/>
 
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="400" width="480">
-<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="400" width="480"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="380" width="440">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="380" width="440"><br/>
 Model transformation was done using Box-Cox formula to find approximately optimal lambda at 0.1. Residual plots are no longer funnel shape after transformation. However, the red lines in both residual plots are still not flat enough due to influential and leverage points(outliers in predictors). <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="400" width="480"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="380" width="440"><br/>
 <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="400" width="480"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="380" width="440"><br/>
 The QQ plot looks better but the tails are still obscuring the normality assumption. If it is indeed normal, most points should lie very closely to the line.<br/>
 Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. <br/>
 
