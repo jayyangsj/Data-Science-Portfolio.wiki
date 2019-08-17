@@ -1,4 +1,4 @@
-(initiating)
+(just an idea)
 ### Cohort Analysis w/ toy data
 (Will apply on crime intelligence data and then patient data later)
 
