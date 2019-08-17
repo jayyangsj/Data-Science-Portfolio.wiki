@@ -1,5 +1,3 @@
-## Project #1: Breast Cancer Classification using Artificial Neural Network (in progress)
-
 Data(Kaggle.com): There are 30 predictor variables and 1 binary response variable. The binary outcome is benign or malignant. The data is already cleaned. This is an exercise to learn about classification using ANN and other ML classification methods. <br/>
 
 What is done:<br/>
