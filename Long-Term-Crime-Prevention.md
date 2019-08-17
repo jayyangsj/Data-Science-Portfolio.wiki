@@ -1,6 +1,6 @@
 (initiating)
 ### Cohort Analysis w/ toy data
-(Will apply on patient data later)
+(Will apply on crime intelligence data and then patient data later)
 
 Tracking treatment and control groups and extracting information and patterns to see how two different groups progress in their status as time elapses.
 
