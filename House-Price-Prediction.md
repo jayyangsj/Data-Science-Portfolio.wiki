@@ -112,6 +112,8 @@ Removed fit:<br/>
 
 
 Model Transformation: <br/>
+BoxCox graph to for optimal lamda:
+<img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="380" width="440"><br/>
 <img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="380" width="440"><img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="380" width="440"><br/>
 Model transformation was done using Box-Cox formula to find approximately optimal lambda at 0.1. Residual plots are no longer funnel shape after transformation. However, the red lines in both residual plots are still not flat enough due to influential and leverage points(outliers in predictors). <br/>
 <img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="380" width="440"><br/>
