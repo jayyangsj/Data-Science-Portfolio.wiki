@@ -36,7 +36,7 @@ packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 > #### Data prepressing:<br/>
 Country, city, and street Features were removed. All houses are in Washington state. Street is unique for each observation. 
 We could use either city or state zip code as categorical feature for location.<br/>
-Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories. These two time-related features might be handled differently later. <br/>
+Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories using decision tree. These two time-related features might be handled differently later. <br/>
 moved response column to the first column of the data frame.<br/>
 converted price to (price/1000)K for better plots and seeing less 0's.(optional)<br/>
 
@@ -108,9 +108,6 @@ Cook's Distance, DFBetas, DFfits, and other methods of ruling out unwanted point
 Removed fit:<br/>
 
 
-
-
-
 Model Transformation: <br/>
 BoxCox graph to for optimal lamda:
 <img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="380" width="440"><br/>
@@ -123,8 +120,27 @@ The QQ plot looks better but the tails are still obscuring the normality assumpt
 Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. <br/>
 
 Model optimization.<br/>
-The goal is to optimize the model to predict average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
+The goal is to optimize the model to predict the average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
 On the other hand, it would make sense to keep most of the predictors if the goal is to determine which predictor variable contribute the most. This is better addressed in Random Forest section because it has a very useful tool called 'feature importance' which effectively determines how much each variable matter to the response.<br/>
+
+Outlier and Leverage diagnostic:
+<img src="https://github.com/jayyangsj/Storage/blob/master/Outlier%20%26%20Leverage%20Diagnostics.png" ><br/>
+
+Fit a new linear model after removing outliers and leverages points. Some of these points are possibly recorded incorrectly. From the diagnostic plot, removed points are extremely far from the cluster(most of them are outside the rectangles).<br/>
+`ds = ds[-c(1079, 123, 2654, 2480, 4573, 4349, 4396, 4347,4346,4463), ]`
+<br/>
+Another round of plots to see how it is<br/>
+# image here
+# image here
+
+Backward elimination<br/>
+Removed Square_basement first because of it shows NA on the summary of fit<br/>
+
+Removed date second because it has the highest p-value on the summary of fit<br/>
+
+Removed year_renovated third(this might be treated differently later)<br/>
+
+
 
 Prediction.<br/>
 RMSE.<br/>
