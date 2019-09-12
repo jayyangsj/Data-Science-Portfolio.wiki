@@ -117,7 +117,8 @@ Model transformation was done using Box-Cox formula to find approximately optima
 <br/>
 <img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="380" width="440"><br/>
 The QQ plot looks better but the tails are still obscuring the normality assumption. If it is indeed normal, most points should lie very closely to the line.<br/>
-Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. <br/>
+Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. However, neither approaches are optimal in my opinion. There should a preferred way to determine which outliers to keep and which to eliminate.<br/>
+To my intuition, if replacing all outliers with the mean, then our goal should be predicting the average of the bulk and not so interested in houses that are special. On the other hand, if we are interested in the average price predicted by a model that is robust to outliers, we should keep the outliers, not all of them but the cluster of outliers that are close to each other. <br/>
 
 Model optimization.<br/>
 The goal is to optimize the model to predict the average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
@@ -127,7 +128,7 @@ Outlier and Leverage diagnostic:
 <img src="https://github.com/jayyangsj/Storage/blob/master/Outlier%20%26%20Leverage%20Diagnostics.png" ><br/>
 
 Fit a new linear model after removing outliers and leverages points. Some of these points are possibly recorded incorrectly. From the diagnostic plot, removed points are extremely far from the cluster(most of them are outside the rectangles).<br/>
-`ds = ds[-c(1079, 123, 2654, 2480, 4573, 4349, 4396, 4347,4346,4463), ]`
+
 <br/>
 Another round of plots to see how it is<br/>
 # image here
