@@ -162,7 +162,7 @@ Random forest has the least error when there are 94 decision trees.<br/>
 The difference in RMSE is large. Random forest is much easier to implement in R and produces much more accurate predictions. 
 
 Feature Importance through random forest
-
+![](https://github.com/jayyangsj/Storage/blob/master/feature%20importance%20plot.png)
 
 
 <br/>
