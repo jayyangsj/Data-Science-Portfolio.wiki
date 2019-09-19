@@ -90,12 +90,12 @@ Two observations are missing entries for bedroom & bathroom. They are replaced b
 
 Multi linear regression model is selected. <br/>
 Residual plots and other plots of the fit.<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="340" width="370">
-<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="340" width="370">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="300" width="320">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="300" width="320">
 From the plot of residual vs fitted values, we can see a funnel shape which means this model requires transformation. 
 From the square root of standardized residual vs fitted plot, we can see violation of homoscedasticity assumption. If variances of residuals have the same distribution, the line should be relatively flat. <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="340" width="370">
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="340" width="370"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="300" width="320">
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="300" width="320"><br/>
 No points are outside the red lines but there certainly many points that have much larger Cook's distance than the majority points. These 'standouts' will influence the regression model.<br/>
 QQ plot indicates big problems, the model assumption of normality is not met.<br/>
 
@@ -108,13 +108,13 @@ Removed fit:<br/>
 
 Model Transformation: <br/>
 BoxCox graph to for optimal lamda:
-<img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="340" width="370"><br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="340" width="350">
-<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="340" width="370"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="300" width="320"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="300" width="320">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="300" width="320"><br/>
 
 Model transformation was done using Box-Cox formula to find approximately optimal lambda at 0.1. Residual plots are no longer funnel shape after transformation. However, the red lines in both residual plots are still not flat enough due to influential and leverage points(outliers in predictors). <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="340" width="370">
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="340" width="370"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="300" width="320">
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="300" width="320"><br/>
 The QQ plot looks better but the tails are still obscuring the normality assumption. If it is normal, most points should lie very close to the line.<br/>
 Depending on the goal of this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. However, neither approaches are optimal in my opinion. There should a preferred way to determine which outliers to keep and which to eliminate.<br/>
 To my intuition, if replacing all outliers with the mean, then our goal should be predicting the average of the bulk and not so interested in houses that are special. On the other hand, if we are interested in the average price predicted by a model that is robust to outliers, we should keep the outliers, not all of them but the cluster of outliers that are close to each other. <br/>
