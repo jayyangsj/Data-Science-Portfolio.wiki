@@ -4,10 +4,10 @@ Data source: https://www.kaggle.com/shree1992/housedata <br/>
 <br/>
 ##### Challenge of this data:<br/>
 The biggest challenge of this project is cleaning it. <br/>
-There are a lot of erroneous values, outliers in the response and influential predictor variables. Quite a few times, some observations managed to stay hidden from detection.In order to pre-process data as ideal as possible, this step has been cumbersome.<br/>
-0 price houses could not be simply replaced by column mean, unless there are very few of those observations in proportion to the number of observations in the data set.<br/>
-Many areas in real estate prices were considered. For example, observation with no bedroom or bathroom but every other feature is within acceptable range(e.g. within 3 standard deviations), the erroneous entries are filled by the average of houses that share the same or similar features and are within the same neighborhood/location(used state zip code).<br/>
-For example, house A is missing the number of bedrooms and bathrooms, but it has reasonable price, lot size and condition in central Seattle. The number of bedrooms and bathrooms was replaced by the average number of bedrooms and bathrooms of the houses that are in the same area and within certain range of features(e.g. lot size). However, it may not be necessary to consider too many features. Price of houses have extreme variations depending on the location, so it might suffice to use average of prices according to house location. <br/>
+There are a lot of erroneous values, outliers in the response and influential predictor variables. Quite a few times, some observations managed to stay hidden from detection. In order to pre-process data as ideal as possible, this step has been cumbersome.<br/>
+0 price houses could not be simply replaced by column mean unless there are very few of those observations in proportion to the number of observations in the data set.<br/>
+Many areas in real estate prices were considered. For example, observation with no bedroom or bathroom but every other feature is within an acceptable range(e.g. within 3 standard deviations), the erroneous entries are filled by the average of houses that share the same or similar features and are within the same neighborhood/location(used state zip code).<br/>
+For example, house A is missing the number of bedrooms and bathrooms, but it has a reasonable price, lot size, and condition in central Seattle. The number of bedrooms and bathrooms was replaced by the average number of bedrooms and bathrooms of the houses that are in the same area and within a certain range of features(e.g. lot size). However, it may not be necessary to consider too many features. Price of houses have extreme variations depending on the location, so it might suffice to use the average of prices according to house location. <br/>
 
 1. What is done:<br/>
 * replaced erroneous values in price(the response) by the average of the houses in the same location and have similar feature values.
@@ -19,7 +19,7 @@ For example, house A is missing the number of bedrooms and bathrooms, but it has
 2. In Progress:<br/>
 * Optimizing code and converting some code to functions.
 * Uploading more graphics and code; polishing work already done.
-* Learning more about the application and practicality about random forest by reading scholarly papers and learning online.<br/>
+* Learning more about the application and practicality about the random forest by reading scholarly papers and learning online.<br/>
 
 packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 <br/>
@@ -35,10 +35,10 @@ packages used in R: caTools, car, ggplot2, randomForest, MASS, etc.<br/>
 (coming soon)<br/>
 > #### Data prepressing:<br/>
 Country, city, and street Features were removed. All houses are in Washington state. Street is unique for each observation. 
-We could use either city or state zip code as categorical feature for location.<br/>
-Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories using decision tree. These two time-related features might be handled differently later. <br/>
+We could use either city or state zip code as a categorical feature for location.<br/>
+Two feature names were changed from yr_built & yr_renovated to year_built & year_renovated for aesthetics in plots. Three features are related to time: date is encoded as categorical since there aren't many different dates and it is not a cohort analysis. Year_built and year_renovated are replaced by the number of years elapsed until the current year(2019). Year_renovated might be changed to binary or ordinal in about 3 to 4 categories using the decision tree. These two time-related features might be handled differently later. <br/>
 moved response column to the first column of the data frame.<br/>
-converted price to (price/1000)K for better plots and seeing less 0's.(optional)<br/>
+converted price to (price/1000)K for better plots and seeing less 0's. (optional)<br/>
 
 checked for missing values.<br/>
 ![](https://github.com/jayyangsj/Storage/blob/master/Checking%20missing%20values.png)
@@ -90,16 +90,14 @@ Two observations are missing entries for bedroom & bathroom. They are replaced b
 
 Multi linear regression model is selected. <br/>
 Residual plots and other plots of the fit.<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="380" width="440">
-<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="380" width="440">
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fitted%201.png" height="380" width="400">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%201.png" height="380" width="400">
 From the plot of residual vs fitted values, we can see a funnel shape which means this model requires transformation. 
 From the square root of standardized residual vs fitted plot, we can see violation of homoscedasticity assumption. If variances of residuals have the same distribution, the line should be relatively flat. <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="380" width="440"><br/>
-No points are outside the red lines but there certainly many points that have much larger Cook's distance than the majority bulk. These 'standouts' will certainly influence the regression model.<br/>
-QQ Plot<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="380" width="440"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%201.png" height="380" width="400">
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%201.png" height="380" width="400"><br/>
+No points are outside the red lines but there certainly many points that have much larger Cook's distance than the majority points. These 'standouts' will influence the regression model.<br/>
 QQ plot indicates big problems, the model assumption of normality is not met.<br/>
-<br/>
 
 Next step is to remove influence points, some leverage points that are also outliers, and maybe some outliers.<br/>
 Influence points affect the model accuracy dramatically. Since there aren't many of them, they are removed. <br/>
@@ -110,19 +108,19 @@ Removed fit:<br/>
 
 Model Transformation: <br/>
 BoxCox graph to for optimal lamda:
-<img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="380" width="440"><br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="380" width="440"><img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="380" width="440"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/BoxCox%20Plot.png" height="380" width="400"><br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Fit%20TR.png" height="380" width="400">
+<img src="https://github.com/jayyangsj/Storage/blob/master/RSR%20Tr.png" height="380" width="400"><br/>
 Model transformation was done using Box-Cox formula to find approximately optimal lambda at 0.1. Residual plots are no longer funnel shape after transformation. However, the red lines in both residual plots are still not flat enough due to influential and leverage points(outliers in predictors). <br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="380" width="440"><br/>
-<br/>
-<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="380" width="440"><br/>
-The QQ plot looks better but the tails are still obscuring the normality assumption. If it is indeed normal, most points should lie very closely to the line.<br/>
+<img src="https://github.com/jayyangsj/Storage/blob/master/Res%20vs%20Lev%20Tr.png" height="380" width="400">
+<img src="https://github.com/jayyangsj/Storage/blob/master/QQ%20Tr.png" height="380" width="400"><br/>
+The QQ plot looks better but the tails are still obscuring the normality assumption. If it is normal, most points should lie very closely to the line.<br/>
 Depending on the goal of the this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. However, neither approaches are optimal in my opinion. There should a preferred way to determine which outliers to keep and which to eliminate.<br/>
 To my intuition, if replacing all outliers with the mean, then our goal should be predicting the average of the bulk and not so interested in houses that are special. On the other hand, if we are interested in the average price predicted by a model that is robust to outliers, we should keep the outliers, not all of them but the cluster of outliers that are close to each other. <br/>
 
 Model optimization.<br/>
 The goal is to optimize the model to predict the average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
-On the other hand, it would make sense to keep most of the predictors if the goal is to determine which predictor variable contribute the most. This is better addressed in Random Forest section because it has a very useful tool called 'feature importance' which effectively determines how much each variable matter to the response.<br/>
+On the other hand, it would make sense to keep most of the predictors if the goal is to determine which predictor variable contribute the most. This is better addressed in the Random Forest section because it has a very useful tool called 'feature importance' which effectively determines how much each variable matter to the response.<br/>
 
 Outlier and Leverage diagnostic:
 <img src="https://github.com/jayyangsj/Storage/blob/master/Outlier%20%26%20Leverage%20Diagnostics.png" ><br/>
