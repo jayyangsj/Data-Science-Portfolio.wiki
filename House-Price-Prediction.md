@@ -119,7 +119,11 @@ The QQ plot looks better but the tails are still obscuring the normality assumpt
 Depending on the goal of this analysis, outliers would be treated differently. I would try both replacing them with them mean within each city and the latter would be removing all of them. However, neither approaches are optimal in my opinion. There should a preferred way to determine which outliers to keep and which to eliminate.<br/>
 To my intuition, if replacing all outliers with the mean, then our goal should be predicting the average of the bulk and not so interested in houses that are special. On the other hand, if we are interested in the average price predicted by a model that is robust to outliers, we should keep the outliers, not all of them but the cluster of outliers that are close to each other. <br/>
 
-##### INSERT IMAGES AFTER IDENTIFING OUTLIERS AND INFLUETIAL POINTS
+After removing several outliers, the newest QQ plot looks like this:
+
+########################## INSERT IMAGE HERE #############################
+Not all outliers are removed because I wish to build a model that is robust to outliers. <br/>
+
 
 Model optimization.<br/>
 The goal is to optimize the model to predict the average price of a house, so some of the predictor variables are removed in the model optimizing process, especially, the ones that are linearly correlated. They cause a bad case of multicollinearity. <br/>
