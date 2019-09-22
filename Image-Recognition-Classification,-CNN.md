@@ -1,5 +1,5 @@
 This project is to learn about Convolutional Neural Networks.
-kera packages in Python are used to classify images of cats and dogs.
+keras package in Python are used to classify images of cats and dogs.
 
 
 ### Classification Results:
