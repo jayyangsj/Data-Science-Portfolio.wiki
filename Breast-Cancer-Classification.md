@@ -26,6 +26,9 @@ Kernal SVM is used for classification and it also performed amazingly well. <br/
 
 Extremely high accuracy is due to the nature of breast cancer data. Almost all classification models perform really well with this type of data. <br/>
 
+#### Naive Bayes: <br/>
+![](https://github.com/jayyangsj/Storage/blob/master/NB%20outcome.png)
+
 ### Code:<br/>
 `import numpy as np
 import matplotlib.pyplot as plt
