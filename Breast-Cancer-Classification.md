@@ -27,7 +27,11 @@ Kernal SVM is used for classification and it also performed amazingly well. <br/
 Extremely high accuracy is due to the nature of breast cancer data. Almost all classification models perform really well with this type of data. <br/>
 
 #### Naive Bayes: <br/>
-![](https://github.com/jayyangsj/Storage/blob/master/NB%20outcome.png)
+![](https://github.com/jayyangsj/Storage/blob/master/NB%20outcome.png)<br/>
+
+#### logistic Regression: <br/>
+![](https://github.com/jayyangsj/Storage/blob/master/LR%20outcome.png)<br/>
+
 
 ### Code:<br/>
 `import numpy as np
@@ -70,6 +74,20 @@ cmRF
 accuraciesRF = cross_val_score(estimator = classifierRF, X = X_train, y = y_train, cv = 10)
 accuraciesRF.mean()
 accuraciesRF.std()
+
+from sklearn.naive_bayes import GaussianNB
+classifierNB = GaussianNB()
+classifierNB.fit(X_train, y_train)
+y_predNB = classifierNB.predict(X_test)
+cmNB = confusion_matrix(y_test, y_predNB)
+cmNB
+
+from sklearn.linear_model import LogisticRegression
+classifierLR = LogisticRegression(random_state = 0)
+classifierLR.fit(X_train, y_train)
+y_predLR = classifierLR.predict(X_test)
+cmLR = confusion_matrix(y_test, y_predLR)
+cmLR
 
 import keras
 from keras.models import Sequential
